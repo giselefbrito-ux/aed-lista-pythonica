@@ -8,4 +8,12 @@ def odd_numbers(n: int) -> list[int]:
     Returns:
         list[int]: lista de números ímpares
     """
-    pass
+    lista_impares = []
+    i = 1
+    
+    while i <= n:
+        if i%2 != 0:
+            lista_impares.append(i)        
+        i+= 1
+    
+    return lista_impares

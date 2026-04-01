@@ -8,4 +8,15 @@ def sum_numbers(n: int) -> int:
     Returns:
         int: soma total
     """
-    pass
+    
+    i = 1
+    soma_total = 0 
+
+    while i <= n: 
+        soma_total += i
+        i+= 1
+
+    return soma_total 
+
+
+    
